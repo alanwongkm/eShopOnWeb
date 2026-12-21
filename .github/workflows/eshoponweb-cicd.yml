@@ -9,7 +9,7 @@ env:
   LOCATION: japaneast
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 773799c1-97f6-43dd-8410-056d28ec597c
-  WEBAPP-NAME: eshoponweb-webapp-alanwongkm
+  WEBAPP-NAME: eshoponweb-webapp-alanwongkmkc
 
 jobs:
   #Build, test and publish .net web project in repository
